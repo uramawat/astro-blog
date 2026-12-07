@@ -12,13 +12,13 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^7.0.5",
-    "@astrojs/sitemap": "^3.7.6",
-    "@iconify-json/lucide": "^1.2.160",
+    "@astrojs/sitemap": "^3.7.7",
+    "@iconify-json/lucide": "^1.2.164",
     "@iconify-json/mdi": "^1.2.3",
-    "@iconify-json/simple-icons": "^1.2.104",
-    "@iconify-json/tabler": "^1.2.47",
+    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/tabler": "^1.2.49",
     "@vercel/analytics": "^2.0.1",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "astro-icon": "^1.1.5"
   },
   "overrides": {
